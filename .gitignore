@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.docx
+INFO_ROLES_GUIDE.txt
+generate_report.py
+__pycache__/
+.idea/
+.vscode/
